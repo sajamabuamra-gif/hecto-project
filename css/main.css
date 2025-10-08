@@ -1,0 +1,48 @@
+body{
+    font-family: var(--main-font);
+}
+.header{
+    padding: 57px 0;
+}
+.header ul{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 35px;
+}
+.header .bar{
+    display: none;
+}
+.list a{
+    color: #0D0E43;
+}
+.header .active{
+    color:  var(--main-color);
+}
+.search form{
+    border-radius: 5px;
+    border: 3px solid #e7e6ef;
+}
+.search form input{
+    border: none;
+    outline: none;
+    width: 200px;
+    padding-left: 9px;
+}
+.search button{
+    border: none;
+    outline: none;
+    background-color: var(--main-color);
+    padding: 8px 13px;
+}
+.search button img {
+    width:15px;
+}
+
+@media screen and (max-width:1200px) {
+    .list,.search {
+        display: none;
+    }
+   .header .bar{
+        display: block;
+    }
+}
