@@ -26,7 +26,7 @@ body{
     border: none;
     outline: none;
     width: 200px;
-    padding-left: 9px;
+    padding: 10px 0 10px 9px; 
 }
 .search button{
     border: none;
@@ -45,4 +45,27 @@ body{
    .header .bar{
         display: block;
     }
+}
+.footer{
+    background-color: #EEEFFB;
+    padding: 50px 0;
+}
+.footer a , .adress-info{
+    color: #8A8FB9;
+}
+.footer .left-side{
+    gap: 35px;
+    align-items: flex-start;
+}
+.footer .right-side{
+    width: 60%;
+}
+.footer-item{
+    gap: 46.65px;
+}
+.footer-item nav{
+    gap: 23.32px;
+}
+.footer .right-side .row {
+  align-items: flex-start; /* محاذاة العناوين من الأعلى */
 }

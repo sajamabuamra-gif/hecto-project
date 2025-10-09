@@ -37,3 +37,24 @@ ul{
     width: calc(100% - 320px);
     margin: auto;
 }
+.text-white{
+     color:#fff;
+}
+.d-flex{
+    display: flex;
+}
+.flex-dir{
+    flex-direction: column;
+}
+.gab-1{
+    gap: 5px;
+}
+.gab-2{
+    gap: 10px;
+}
+.gab-3{
+    gap: 15px;
+}
+.gab-4{
+    gap: 20px;
+}
