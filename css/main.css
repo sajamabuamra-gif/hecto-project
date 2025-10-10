@@ -21,6 +21,7 @@ body{
 .search form{
     border-radius: 5px;
     border: 3px solid #e7e6ef;
+    display: flex;
 }
 .search form input{
     border: none;
@@ -39,7 +40,7 @@ body{
 }
 
 @media screen and (max-width:1200px) {
-    .list,.search {
+    .list, .header .search {
         display: none;
     }
    .header .bar{
@@ -50,22 +51,41 @@ body{
     background-color: #EEEFFB;
     padding: 50px 0;
 }
-.footer a , .adress-info{
+.footer .row{
+    gap: 30px;
+}
+.footer .right-side .row {
+  align-items: flex-start;
+  gap: 35px; 
+}
+.footer a , .adress-info ,input::placeholder{
     color: #8A8FB9;
 }
 .footer .left-side{
     gap: 35px;
     align-items: flex-start;
+    width: calc((100% - 30px) /2 );
 }
 .footer .right-side{
-    width: 60%;
+    width: calc((100% - 30px) /2 );
 }
 .footer-item{
     gap: 46.65px;
+    width: calc((100% - 70px) / 3);
 }
 .footer-item nav{
     gap: 23.32px;
 }
-.footer .right-side .row {
-  align-items: flex-start; /* محاذاة العناوين من الأعلى */
+@media screen and (max-width:992px) {
+    .footer .left-side,.footer .right-side {
+        width: 100%;
+    }
+}
+@media screen and (max-width:576px) {
+    .footer{
+        text-align: center;
+    }
+    .footer-item{
+        width: 100%;
+    }
 }
