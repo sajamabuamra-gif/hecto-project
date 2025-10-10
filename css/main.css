@@ -1,6 +1,7 @@
 body{
     font-family: var(--main-font);
 }
+/*header*/
 .header{
     padding: 57px 0;
 }
@@ -34,6 +35,7 @@ body{
     outline: none;
     background-color: var(--main-color);
     padding: 8px 13px;
+    font-family: var(--third-font);
 }
 .search button img {
     width:15px;
@@ -47,6 +49,54 @@ body{
         display: block;
     }
 }
+/*newsletter*/
+.newslater{
+    background-image: url('../img/newsletter/newsletter.webp');
+    padding: 150px 0;
+    text-align: center;
+    font-family: var(--sucondary-font);
+}
+.newslater h2 {
+    margin-bottom: 50px;
+    color: #151875;
+    font-size: 35px;
+    margin-left: 540px;
+    margin-right: 540px;
+}
+.shop-btn{
+    transition: all .5s;
+}
+.shop-btn:hover{
+    background-color: #0D0E43;
+}
+@media screen and (max-width:1400px) {
+    .newslater h2{
+        margin-left: 370px;
+    margin-right: 370px;
+    }
+}
+/* clinet*/
+.clients{
+    padding: 50px 0;
+}
+.clients .row{
+    flex-wrap: nowrap;
+    gap: 15px;
+    overflow-x: auto;
+}
+.clients .logo {
+    width: calc((100% - 75px) / 6);
+}
+.clients img {
+    width: 150px;
+    height: 150px;
+}
+@media screen and (max-width:900px) {
+    .clients .logo{
+        width: calc((100% - 30px) / 3);
+    }
+}
+/*footer*/
 .footer{
     background-color: #EEEFFB;
     padding: 50px 0;
