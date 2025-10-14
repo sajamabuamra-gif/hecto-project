@@ -75,7 +75,6 @@ body{
 .hero-img img{
     width: 100%;
 } */
- 
 /* Featured Products*/
 .featured-product{
     padding: 50px 0;
@@ -151,6 +150,68 @@ body{
 .product:hover .color-three{
     background-color: #FFEAC1;
 }
+ /* Leatest Products*/
+ .Leatest-product{
+    padding: 50px 0;
+}
+.list-product ul{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 35px;
+    text-align: center;  
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 58px;
+    color: #151875;
+}
+.list-product .active{
+    color:  var(--main-color);
+    text-decoration-line: underline;
+}
+.Leatest-product h2 {
+    margin-bottom: 46px;
+    color: #1A0B5B;
+    font-family: var(--sucondary-font);
+}
+.Leatest-product .row{
+    justify-content: flex-start;
+    gap: 15px;
+}
+.Leatest-product .product{
+    flex-grow: 1;
+    flex-basis: 200px;
+    flex-shrink: 0;
+     box-shadow: 0px 4px 4px #00000040;
+}
+.product .img-product {
+    background-color: #F6F7FB;
+    padding: 30px;
+    border-radius: 4px;
+    height: 300px;
+}
+.product-leatest-details{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 10px;
+    transition: all .6s;
+}
+.leatest-info{
+    display: flex;
+    gap: 12px;
+    color: #151875;
+    transition: all .5s;
+    justify-content: space-between;
+}
+.new-price{
+    color: var(--main-color);
+    text-decoration-line: line-through;
+   
+}
+.img-product:hover{
+    border: solid 2px #000;
+}
+
 /*newsletter*/
 .newslater{
     background-image: url('../img/newsletter/newsletter.webp');
