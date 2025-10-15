@@ -251,7 +251,59 @@ body{
     color: #151875;
     padding-bottom: 20px;
 }
-
+/* Trending Products*/
+.Trending-Products{
+    padding: 50px 0;
+}
+.Trending-Products h2 {
+    margin-bottom: 46px;
+    color: #1A0B5B;
+    font-family: var(--sucondary-font);
+}
+.Trending-Products .row{
+    justify-content: flex-start;
+    gap: 15px;
+}
+.Trending-Products .t-product{
+    background-color: #fff;
+    flex-grow: 1;
+    flex-basis: 200px;
+    flex-shrink: 0;
+     box-shadow: 0px 4px 4px #00000040;
+}
+.t-product .img {
+    background-color: #F6F7FB;
+    padding: 30px;
+    border-radius: 4px;
+    height: 300px;
+    margin: 10px;
+}
+.t-product-details{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 10px;
+    transition: all .6s;
+}
+.t-product-info{
+    display: flex;
+    gap: 12px;
+    color: #151875;
+    transition: all .5s;
+    justify-content: center;
+    align-items: center;
+}
+.t-product-details h3{
+    transition: all .5s;
+    color: #151875;
+}
+.old-pr{
+    color: #151875;
+}
+.new-pr{
+    color: rgb(26, 11, 91,32%);
+    text-decoration-line: line-through;
+}
 /*newsletter*/
 .newslater{
     background-image: url('../img/newsletter/newsletter.webp');
