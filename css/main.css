@@ -211,6 +211,46 @@ body{
 .img-product:hover{
     border: solid 2px #000;
 }
+/*What Shopex Offer!*/
+.What-Shopex-Offer{
+    padding: 50px 0;
+}
+.What-Shopex-Offer .row{
+    justify-content: flex-start;
+    gap: 15px;
+}
+.What-Shopex-Offer h2{
+    margin-bottom: 46px;
+    color: #1A0B5B;
+    font-family: var(--sucondary-font);
+}
+.oferr{
+    flex-grow: 1;
+    flex-basis: 200px;
+    flex-shrink: 0;
+     box-shadow: 0px 4px 4px #00000040;    
+}
+.ofeer-img{
+    background-color: #fff;
+    padding: 30px 30px 20px;
+    border-radius: 4px;
+    height: 130px;
+}
+.offer-details{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 10px;
+    transition: all .6s;
+}
+.offer-details p {
+    padding-bottom: 20px;
+    color: rgb(26, 11, 91,32%);
+}
+.offer-text{
+    color: #151875;
+    padding-bottom: 20px;
+}
 
 /*newsletter*/
 .newslater{
