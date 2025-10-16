@@ -63,6 +63,9 @@ ul{
 .flex-dir{
     flex-direction: column;
 }
+.flex-row{
+    flex-direction: row;
+}
 .gab-1{
     gap: 5px;
 }
